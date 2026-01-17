@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: 1f6d9936d4f541f469c0a795ea2e7088
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - 'Ciutadella Rounded '
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: a3dff8cc0fd91414b8afd031d7a4271b, type: 3}
+  - {fileID: 12800000, guid: deb5d562c8181d048a12f06f9e2dc511, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
